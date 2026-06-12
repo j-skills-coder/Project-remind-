@@ -1,0 +1,277 @@
+/*Reset*/
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+} 
+
+/* BODY*/
+
+body{
+  font-family:Arial;
+  line-height: 1.6;
+  background-color: #f5f7fb;
+  color:#222;
+}
+
+
+/* NAV BAR */
+
+.nav-bar{
+  color:#0d1b2a;
+  padding:20px 8% 10px ;
+}
+.nav-container{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo{
+  color: white;
+}
+.nav-links{
+  display: flex;
+  gap: 25px;
+  list-style:none;
+}
+.nav-links a:hover{
+  color: #00b4d8;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* BUTTON */
+
+.btn{
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn:hover{
+  background-color: #0056c7;
+}
+
+.hero{
+  background-image: url("ww.jpeg");
+  background-size:cover;
+  color: #fff;
+  padding:210px;
+  text-align: center;
+ /* background: linear-gradient(RGBA(0,0,0,0.6), RGBA(0,0,0,0.6));*/
+  
+  
+}
+.hero-btns{
+  background: transparent;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 20px;
+  font-size: 30px;
+  font-weight: 50px;
+}
+.btn-outline{
+  background: transparent;
+  border: 4px solid;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 5px;
+  border:radius 5pxp;
+}
+
+/* ABOUT US*/
+.about{
+  padding: 80px 10%;
+  text-align: center;
+  
+}
+.about h2{
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* TRACKS*/
+.tracks{
+  padding: 80px 10%;
+  text-align: center;
+}
+.tracks h2{
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 40px;
+}
+.tracks-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+} 
+.card{
+  background: #fff;
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow:0px 5px 15px rgba(0,0,0,0.1) ;
+}
+.card:hover{
+  transform: translateY(-10px);
+}
+
+/* BENEFITS SECTION*/
+
+.benefit{
+  background-color: #0d1b2a;
+  color: #fff;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.benefit h2{
+  margin-bottom:20px;
+}
+.benefit ul{
+  padding-left:20px;
+}
+
+
+/* EVENT DETAILS */
+.event-details{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.event-grid{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.event-grid div{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* SCHEDULE */
+.schedule{
+    padding:80px 10%;
+    background:white;
+}
+
+.schedule h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.schedule-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+    padding:80px 10%;
+}
+
+.testimonials h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+/* FAQ */
+.faq{
+    padding:80px 10%;
+    background:white;
+}
+
+.faq h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.faq-item{
+    background:#f5f7fb;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+}
+
+/* CTA */
+.cta{
+    background:#00b4d8;
+    color:white;
+    text-align:center;
+    padding:80px 10%;
+}
+
+.cta h2{
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+/* Footer*/
+
+.footer{
+  background: #111;
+  color: #fff;
+  padding: 50px 10%;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  
+}
+
+.copyright{
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* RESPONSE*/
+
+@media ( max-width:900px){
+  .nav-container{
+    flex-direction: column;
+    gap: 20px;
+  }
+  .nav-links{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .hero h2{
+    font-size: 38px;
+  }
+  
+  .hero-features{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .tracks-container{
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-grid{
+    grid-template-columns: 1fr;
+  }
+}
+  
+
